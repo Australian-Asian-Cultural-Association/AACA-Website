@@ -316,3 +316,14 @@ html[lang|="zh"] .aaca-facts strong, html[lang|="zh"] .aaca-badge { letter-spaci
 .aaca-qr figcaption { margin-top: 8px; font-size: .9rem; color: var(--aaca-blue-dark); font-weight: 600; }
 .aaca-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 @media (max-width: 720px) { .aaca-apply { flex-direction: column; align-items: flex-start; } .aaca-qr { align-self: center; } }
+
+/* ===== Partner page (Moonlight Music Centre) ===== */
+.aaca-photo { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: var(--aaca-shadow); }
+.aaca-media { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+.aaca-media--2 { grid-template-columns: repeat(2, 1fr); }
+.aaca-media figure { margin: 0; background: #fff; border-radius: 12px; padding: 10px; box-shadow: var(--aaca-shadow); }
+.aaca-media img { display: block; width: 100%; height: 260px; object-fit: contain; }
+.aaca-media figcaption { margin-top: 8px; font-size: .9rem; color: var(--aaca-blue-dark); }
+.aaca-timeline-card { margin-top: 36px; }
+.aaca-timeline-card:first-of-type { margin-top: 0; }
+@media (max-width: 720px) { .aaca-media, .aaca-media--2 { grid-template-columns: 1fr; } .aaca-media img { height: auto; max-height: 420px; } }
